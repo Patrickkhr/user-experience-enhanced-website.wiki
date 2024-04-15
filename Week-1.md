@@ -10,6 +10,8 @@ Ik heb al eerder een interactie gemaakt, de interactie werkt nu nog met een page
  
 [Project Board](https://github.com/users/Patrickkhr/projects/3/views/1)
 
+https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
+
 ### Analyse feedback opdrachtgever
 
 #### Algemene Feedback
@@ -39,6 +41,7 @@ Ik heb al eerder een interactie gemaakt, de interactie werkt nu nog met een page
 
 * De client-side interactie verrijken met loading states, feedback en success states
 
+* 
 
 
 # Ontwerpen 🎨
