@@ -2,6 +2,14 @@
 
 ## Inventarisatie Tumi Mundo
 
+Ik heb gekeken naar wat er moet gebeuren en heb de bestaande informatie samengevoegd in een project board en issues ingeschoten voor mezelf hierdoor heb ik een goed beeld heb over wat ik moet gaan doen en hierdoor kan ik en mijn team makkelijk informatie terug vinden en toevoegen.
+
+Wat komt mij bekend voor, wat heb ik al vaker gedaan en wat lijkt me lastig
+
+Ik heb al eerder een interactie gemaakt, de interactie werkt nu nog met een page refresh. Ik weet nu nog niet heel goed wat ik moet gaan doen om de interactie beter te maken en om ervoor te zorgen dat de interactie werkt zonder page refresh.
+ 
+[Project Board](https://github.com/users/Patrickkhr/projects/3/views/1)
+
 ### Analyse feedback opdrachtgever
 
 #### Algemene Feedback
@@ -26,6 +34,10 @@
 * Goed het ontwerp omgezet naar code.
 
 ### Todo list
+
+* Uitzoeken hoe ik een interactie kan maken die je met client-side scripting kan verrijken
+
+* De client-side interactie verrijken met loading states, feedback en success states
 
 
 
