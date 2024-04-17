@@ -12,6 +12,9 @@ Ik heb al eerder een interactie gemaakt, de interactie werkt nu nog met een page
 
 https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch
 
+<img width="787" alt="image" src="https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/6f608624-6d2b-4e5d-bc99-18f2fac35c14">
+
+
 ### Analyse feedback opdrachtgever
 
 #### Algemene Feedback
