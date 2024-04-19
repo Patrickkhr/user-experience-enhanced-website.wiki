@@ -51,6 +51,9 @@ Een UML diagram is een manier om systemen en software te visualiseren met behulp
 
 <img width="787" alt="image" src="https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/6f608624-6d2b-4e5d-bc99-18f2fac35c14">
 
+![image](https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/ea58a624-ad9e-471f-98d3-82193072f915)
+
+
 ![image](https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/a3e1e6ed-e35f-4e1f-8b93-a8b815ce2b37)
 
 
