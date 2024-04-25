@@ -59,6 +59,91 @@ Een UML diagram is een manier om systemen en software te visualiseren met behulp
 
 # Bouwen ⚒
 
+Ik ben bezig geweest met het refactoren van mijn code, dit heb ik gedaan door de stories, liked-playlists en suggested-playlists in partials te zetten. Hierdoor is mijn ook code overzichtelijker en kan ik de playlists makkelijker op meerdere plekken gebruiken.
+
+
+``` ejs
+
+<section>
+    <div>
+      <h2>All stories</h2>
+      <a href="/all-stories"><h3>Show all</h3></a>
+    </div>
+    <form action="/" method="get">
+    <% language.forEach(language => { %>
+      <button aria-label="language" type="button">
+        <img src="https://fdnd-agency.directus.app/assets/<%= language.flag %>" width="22" height="16"
+          onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="language flag">
+        <%- language.language %>
+      </button>
+      <% }) %>
+    </form>
+
+    <%- include('./partials/stories') %>
+
+    <span class="tab-buttons">
+      <button id="prevBtn" aria-label="previous"><</button>
+      <button id="nextBtn" aria-label="next">></button>
+    </span>
+  </section>
+
+```
+
+``` ejs
+
+<section>
+    <h2>Liked playlists</h2>
+    <div class="liked-playlist">
+      <% if (playlist.filter(playlistItem => likes[playlistItem.id]).length > 0) { %>
+        <%- include('./partials/liked-playlist') %>
+      <% } else { %>
+        <div>
+          <p>You have no liked playlists.</p>
+        </div>
+      <% } %>
+    </div>
+
+
+    <h2>Suggested playlists</h2>
+    <div>
+      <% if (playlist.filter(playlistItem => !likes[playlistItem.id]).length > 0) { %>
+      <ul>
+        <%- include('./partials/suggested-playlist') %>
+      </ul>
+      <% } else { %>
+        <div>
+          <p>no suggested playlists</p>
+        </div>
+      <% } %>
+    </div>
+  </section>
+
+```
+
+Ook ben ik bezig geweest met het optimaliseren van CLS, ik heb overal in mijn code bij de img tags de juiste width en height meegegeven zodat bij het laden de pagina niet verplaats maar er al ruimte gemaakt wordt voor de image.
+
+``` ejs
+
+<img src="https://fdnd-agency.directus.app/assets/<%= language.flag %>" width="22" height="16"
+          onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="language flag">
+
+```
+
 # Integreren ✈️
 
+Live zetten
+Ik ga mijn website live gezet met behulp van render:
+
+Op de Render website:
+* Klik op new +;
+* Kies Web Service;
+* Build en deploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live;
+
 # Testen ✅
+
+![image](https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/7a428dea-eddc-45dd-b6b9-c01fa70e68dd)
+
+![image](https://github.com/Patrickkhr/user-experience-enhanced-website/assets/143999685/58df63cc-c77a-4150-ac16-3c4747aef32b)
