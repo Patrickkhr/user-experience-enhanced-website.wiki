@@ -64,9 +64,18 @@ Ik heb de user experience verbeterd door nieuwe afbeelding formaten te gebruiken
                 <source srcset="https://fdnd-agency.directus.app/assets/<%= playlist.image %>?format=webp" type="image/webp">
                 <img class="playlist-img" src="https://fdnd-agency.directus.app/assets/<%= playlist.image %>?format=webp" width="112" 
                 height="95" 
-                onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="playlist">
+                loading="lazy" onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="playlist">
               <% } %>
             </picture>
+```
+
+Ook heb ik overal in mijn code loading: lazy toegevoegd om de performance te verbeteren
+
+``` ejs
+
+<img class="playlist-img" src="https://fdnd-agency.directus.app/assets/<%= playlist.image %>?format=webp" width="112" height="95" 
+                loading="lazy" onerror="this.onerror=null;this.src='Placeholder-1.png';" alt="playlist">
+
 ```
 
 # Integreren ✈️
