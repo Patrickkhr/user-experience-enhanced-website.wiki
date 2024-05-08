@@ -80,6 +80,17 @@ Ook heb ik overal in mijn code loading: lazy toegevoegd om de performance te ver
 
 # Integreren ✈️
 
+Live zetten
+Ik ga mijn website live gezet met behulp van render:
+
+Op de Render website:
+* Klik op new +;
+* Kies Web Service;
+* Build en deploy from vanuit je Git repository;
+* Connect je repository;
+* Volg de aangegeven stappen;
+* Deploy je website en ga live;
+
 # Testen ✅
 
 ### Performence audit voor het verbeteren van de user experience met behulp van nieuwe afbeeldingsformaten
